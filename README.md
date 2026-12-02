@@ -6,8 +6,6 @@
 <img align="right" alt="AI Engineering" height="180px" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif">
 
 <p align="left">
-🤖 **Senior AI Engineer | Agentic AI | Google Cloud Platform**
-
 🎓 Graduado em Engenharia Hídrica pela UNIFEI e especializado em Ciência de Dados.
 
 🚀 Atualmente, trabalho no desenvolvimento de soluções de Inteligência Artificial, com foco em **IA Agêntica (Agentic AI)**, construindo agentes inteligentes e aplicações baseadas em LLMs, desde a concepção da arquitetura até a integração e implantação em produção.
